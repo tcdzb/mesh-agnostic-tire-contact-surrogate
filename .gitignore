@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+outputs/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Proprietary trained weights and raw FEA sources are never distributed here.
+*.pt
+*.pth
+*.ckpt
+*.vtu
+*.inp

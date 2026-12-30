@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or the example data, please cite the accompanying manuscript."
+title: "A mesh-agnostic geometry-material-load conditioned graph surrogate for tire static contact pressure and footprint"
+type: software
+version: 1.0.0
+date-released: 2026-12-30
+license: PolyForm-Noncommercial-1.0.0
+authors:
+  - family-names: Li
+    given-names: Xiaoming
+    affiliation: "Aeolus Tyre Co., Ltd., R&D Center, Jiaozuo, Henan, China"
+  - family-names: Niu
+    given-names: Zhuangzhi
+    affiliation: "Aeolus Tyre Co., Ltd., R&D Center, Jiaozuo, Henan, China"
+  - family-names: He
+    given-names: Jian
+    affiliation: "China National Tire & Rubber Co., Ltd., Science and Technology Innovation Center, Beijing, China"
+  - family-names: Wang
+    given-names: Jing
+    affiliation: "China National Tire & Rubber Co., Ltd., Science and Technology Innovation Center, Beijing, China"
+  - family-names: Hao
+    given-names: Yingquan
+    affiliation: "Sinochem Digital Intelligence Technology Co., Ltd., Digital Intelligence Innovation Research Center, Beijing, China"
+    email: haoyingquan@sinochem.com
+preferred-citation:
+  type: article
+  title: "A mesh-agnostic geometry-material-load conditioned graph surrogate for tire static contact pressure and footprint"
+  authors:
+    - family-names: Li
+      given-names: Xiaoming
+    - family-names: Niu
+      given-names: Zhuangzhi
+    - family-names: He
+      given-names: Jian
+    - family-names: Wang
+      given-names: Jing
+    - family-names: Hao
+      given-names: Yingquan
+  journal: "Computer Methods in Applied Mechanics and Engineering"
+  year: 2026
+  notes: "Manuscript submitted; bibliographic details will be updated after publication."

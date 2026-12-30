@@ -1,0 +1,13 @@
+{
+  "paper_name": "MCSM",
+  "internal_version": "v7",
+  "paper_definition": "Mesh-Conditioned Surrogate Model: original mixed-mesh FE section graph + SectionNet",
+  "architecture": "SectionNet",
+  "input_format": "mixed-mesh original FE section cache (no mesh_s key)",
+  "channels": 67,
+  "width": 96,
+  "graph_channels": 24,
+  "hops": 4,
+  "seed_ensemble": [42, 73, 101],
+  "weights_published": false
+}

@@ -1,0 +1,13 @@
+{
+  "paper_name": "MRSM",
+  "internal_version": "v8",
+  "paper_definition": "Meshless Remesh Surrogate Model: canonical triangular remeshed section graph + TriangleNet",
+  "architecture": "TriangleNet",
+  "input_format": "canonical triangular remeshed section cache (contains mesh_s key)",
+  "channels": 67,
+  "width": 96,
+  "graph_channels": 24,
+  "hops": 4,
+  "seed_ensemble": [42, 73, 101],
+  "weights_published": false
+}
